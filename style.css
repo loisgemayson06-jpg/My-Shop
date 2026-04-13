@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/*Handles the overall canvas of the website.*/
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url('images/background.gif') no-repeat center center fixed; 
+    background-size: cover;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    padding: 15px;
+}
+
+.form-box {
+    background: rgba(255, 255, 255, 0.85); 
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px); 
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+h2 {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/*Form Inputs and Buttons - This block ensures that 
+the fields where you type and the buttons you click are easy to use. */
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: rgba(238, 238, 238, 0.8);
+    font-size: 16px;
+    outline: none;
+}
+
+input::-ms-reveal,
+input::-ms-clear {
+    display: none;
+}
+
+/* Its for the "Show" button to sit inside the password box*/
+
+.password-container {
+    position: relative;
+    width: 100%;
+}
+
+.password-container input {
+    padding-right: 80px;
+}
+
+.show-hide-btn {
+    position: absolute;
+    right: 8px;
+    top: 22px; 
+    transform: translateY(-50%);
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    background: #7494ec;
+    color: #fff;
+    font-size: 12px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.show-hide-btn:hover {
+    background: #5f7de0;
+}
+
+button[type="submit"] {
+    display: block;
+    width: 120px;
+    margin: 10px auto 0;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #7494ec;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button[type="submit"]:hover {
+    background: #5f7de0;
+    transform: translateY(-2px);
+}
+
+h1{
+    font-size: 50px;
+}
+
+span{
+    color: #7494ec;
+}
+
+.box p {
+    font-size: 22px;
+}
+
+.box button {
+    display: block;
+    width: 300px;
+    margin: 0 auto;
+}
